@@ -1,28 +1,28 @@
-# sample-list — 프로젝트 지침 (모든 AI 공용)
+# sample-list — project instructions (shared by all AIs)
 
-> **클로드·코덱스·다른 AI가 함께 읽는 파일이다.** 클로드는 `CLAUDE.md`가 이 파일을 불러온다(`@AGENTS.md`). **규칙은 여기에만 쓴다** — `CLAUDE.md`에 쓰면 다른 AI가 못 본다.
+> **Read by Claude, Codex and other AIs together.** Claude's `CLAUDE.md` pulls this file in (`@AGENTS.md`). **Write rules only here** — rules written in `CLAUDE.md` are invisible to other AIs.
 
-## 무엇인가
+## What this is
 
-샘플 리스트 — 손님이 사진을 올리는 공개 페이지 (GitHub Pages `bravo8workroom.github.io/sample-list` + Supabase). ⚠ 공개 저장소 — 개인정보·열쇠 절대 금지.
+Sample list — public page where customers upload photos (GitHub Pages `bravo8workroom.github.io/sample-list` + Supabase). ⚠ Public repository — personal data and keys are absolutely forbidden.
 
-## 먼저 읽을 것 (순서대로, 필요한 것만)
+## Read first (in order, only what you need)
 
-| 순서 | 파일 | 언제 |
+| Order | File | When |
 |---|---|---|
-| 1 | `~\.claude\CLAUDE.md` — 전역 규칙. **§0-0이 다른 AI용 번역표**(스킬·일꾼·훅을 어떻게 대신하나) | 항상 (코덱스는 `~\.codex\AGENTS.md`가 그리로 보낸다) |
-| 2 | `~\vault-workspace\WORKSPACE_MASTER.md` **§1-2 ④** — 이 프로젝트의 진입점·스택·함정 | 처음 들어왔을 때 |
-| 3 | `~\vault-workspace\handoff\INDEX.md` 맨 위 호출이름 표 — 지금 어디까지 했나 | 이어서 할 때. **인수인계서는 한 번에 하나만** |
-| 4 | `~\vault-workspace\부품서랍\_INDEX.md` 앞부분(Read map)만 | UI·화면을 만들 때만 |
+| 1 | `~\.claude\CLAUDE.md` — global rules. **§0-0 is the translation table for other AIs** (how to substitute for skills, workers, hooks) | Always (Codex is routed there by `~\.codex\AGENTS.md`) |
+| 2 | `~\vault-workspace\WORKSPACE_MASTER.md` **§1-2 ④** — this project's entry point, stack, pitfalls | When first entering the project |
+| 3 | `~\vault-workspace\handoff\INDEX.md` top call-name table — how far we got | When resuming. **Open only one handoff note at a time** |
+| 4 | `~\vault-workspace\부품서랍\_INDEX.md` front part (Read map) only | Only when building UI/screens |
 
-## 이 프로젝트의 스킬 (직원 자리)
+## This project's skills (staff seats)
 
-없음. 전역 스킬 32개는 `~\vault-workspace\스킬목록.md`에서 찾아 그 `SKILL.md`를 읽고 따른다. 코덱스는 `$이름`으로 부를 수 있다(`~\.agents\skills`에 설치됨).
+None. Find the 32 global skills in `~\vault-workspace\스킬목록.md`, read the `SKILL.md`, and follow it. Codex can call them as `$이름` (installed in `~\.agents\skills`).
 
-## ⚠ 수파베이스 전송량 한도
+## ⚠ Supabase egress limit
 
-로드맵과 같은 조직이라 무료 5GB를 함께 쓴다 — 다음에 넘으면 바로 막힌다. 사진·명단을 되풀이해 받는 코드를 만들기 전에 `C:\projects\로드맵\AGENTS.md` 함정 20을 읽는다(사장님 2026-10-22).
+It shares the same organization as the Roadmap, so the free 5GB is used together — the next time it is exceeded, it is blocked immediately. Before writing code that repeatedly downloads photos or the name list, read pitfall 20 in `C:\projects\로드맵\AGENTS.md` (owner 2026-10-22).
 
-## 동기화·출고
+## Sync and shipping
 
-자동이다 — 10분마다 창고(네이버 박스 git, 원격 `box`)로 올리고, 부팅 때 받는다. **손대지 마라.** 직접 올려야 할 때는 `shipout` 스킬 절차 그대로. 커밋 메시지는 한글.
+Automatic — pushed to the warehouse (Naver Box git, remote `box`) every 10 minutes and pulled at boot. **Do not touch it.** When you must push manually, follow the `shipout` skill procedure exactly. Commit messages are in Korean.
