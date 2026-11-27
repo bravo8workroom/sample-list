@@ -1,3 +1,17 @@
 
 # 테스트 이미지 — Supabase Storage 사용, git 커밋 금지
 uploads/
+
+# D-195 (2026-11-27) work photos/videos/audio stay on the PC in C:projects_작업중 — only the app folders below may add new ones
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.heic
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
